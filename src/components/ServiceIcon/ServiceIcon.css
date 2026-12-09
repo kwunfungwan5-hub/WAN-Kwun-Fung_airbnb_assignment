@@ -1,0 +1,13 @@
+.ds-service-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 20);
+  height: calc(var(--spacing) * 20);
+}
+
+.ds-service-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,11 @@
+Currently selected nodes:
+- 2429:2481: Reservations · Row 1
+
+
+<frame id="2429:2481" name="Reservations · Row 1" x="0" y="64" width="1312" height="120">
+  <instance id="424:10809" name="Callouts" x="0" y="0" width="416" height="120" />
+  <instance id="424:10810" name="Callouts" x="448" y="0" width="416" height="120" />
+  <instance id="2440:6009" name="Callouts" x="896" y="0" width="416" height="120" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

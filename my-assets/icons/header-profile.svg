@@ -1,0 +1,16 @@
+<svg width="97" height="57" viewBox="0 0 97 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="96" height="56" rx="24" fill="white"/>
+<rect x="0.5" y="0.5" width="96" height="56" rx="24" stroke="#E7E7E7"/>
+<line x1="16.5" y1="23.75" x2="30.5" y2="23.75" stroke-width="1.5" stroke="#213338"/>
+<line x1="16.5" y1="27.75" x2="30.5" y2="27.75" stroke-width="1.5" stroke="#213338"/>
+<line x1="16.5" y1="31.75" x2="30.5" y2="31.75" stroke-width="1.5" stroke="#213338"/>
+<circle cx="63.5" cy="28.5" r="15" fill="#53686C"/>
+<circle cx="74.5" cy="15.5" r="5.5" fill="#263C42" stroke="white"/>
+<mask id="mask0_6_802" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="51" y="16" width="25" height="25">
+<circle cx="63.5" cy="28.5" r="12.1875" fill="#737373"/>
+</mask>
+<g mask="url(#mask0_6_802)">
+<circle cx="63.5" cy="26.625" r="6.5625" fill="white"/>
+<circle cx="63.5" cy="42.5625" r="11.25" fill="white"/>
+</g>
+</svg>

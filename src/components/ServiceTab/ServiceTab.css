@@ -1,0 +1,111 @@
+.ds-service-tab {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 0.5);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.ds-service-tab__icon-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 24);
+  height: calc(var(--spacing) * 24);
+  background: var(--color-shade-01);
+  border-radius: var(--radius-lg);
+  padding: calc(var(--spacing) * 2);
+  overflow: clip;
+  position: relative;
+  transition: padding var(--duration-fast) var(--ease-standard);
+}
+
+/* Outer tile: 5% tint on Hover and Selected via ::before */
+.ds-service-tab:hover .ds-service-tab__icon-item::before,
+.ds-service-tab--selected .ds-service-tab__icon-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-shade-02);
+  opacity: 0.05;
+  border-radius: inherit;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ds-service-tab:hover .ds-service-tab__icon-item,
+.ds-service-tab--selected .ds-service-tab__icon-item {
+  padding: calc(var(--spacing) * 1.5);
+}
+
+.ds-service-tab:hover {
+  gap: calc(var(--spacing) * 2);
+}
+
+/* Ensure content sits above the ::before tint */
+.ds-service-tab__icon-item > * {
+  position: relative;
+  z-index: 1;
+}
+
+.ds-service-tab__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 16);
+  height: calc(var(--spacing) * 16);
+}
+
+/* Inner icon wrapper: 5% tint on Selected only via ::before, gradient border via ::after */
+.ds-service-tab__icon--selected {
+  width: calc(var(--spacing) * 20);
+  height: calc(var(--spacing) * 20);
+  border: none;
+  border-radius: var(--radius-md);
+  position: relative;
+}
+
+.ds-service-tab--selected .ds-service-tab__icon--selected::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-shade-02);
+  opacity: 0.05;
+  border-radius: inherit;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ds-service-tab--selected .ds-service-tab__icon--selected::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: var(--border-width-thin);
+  background: linear-gradient(to right, var(--color-primary-02), var(--color-shade-02));
+  -webkit-mask: linear-gradient(var(--color-shade-01) 0 0) content-box, linear-gradient(var(--color-shade-01) 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ds-service-tab__icon--selected img {
+  width: calc(var(--spacing) * 16);
+  height: calc(var(--spacing) * 16);
+  position: relative;
+  z-index: 1;
+}
+
+.ds-service-tab__label {
+  font-size: var(--text-type-heading-section);
+  font-weight: var(--font-weight-bold);
+  line-height: calc(var(--spacing) * 8);
+  color: var(--color-on-primary);
+  text-align: center;
+  white-space: nowrap;
+}

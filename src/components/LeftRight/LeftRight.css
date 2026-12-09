@@ -1,0 +1,39 @@
+.ds-left-right {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 8);
+  background: var(--color-shade-01);
+  border: 1px solid var(--color-border);
+  border-radius: calc(var(--spacing) * 8);
+  padding: calc(var(--spacing) * 1) calc(var(--spacing) * 2);
+}
+
+.ds-left-right__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  border: none;
+  border-radius: calc(var(--spacing) * 4);
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.ds-left-right__button--left {
+  background: var(--color-surface-raised);
+}
+
+.ds-left-right__button--right {
+  background: var(--color-shade-01);
+}
+
+.ds-left-right__button--right img {
+  transform: rotate(180deg) scaleY(-1);
+}
+
+.ds-left-right__button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

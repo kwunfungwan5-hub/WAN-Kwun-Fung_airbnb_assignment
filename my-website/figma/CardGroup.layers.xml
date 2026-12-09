@@ -1,0 +1,20 @@
+Currently selected nodes:
+- 424:10613: Card Group
+
+
+<frame id="424:10613" name="Card Group" x="0" y="72" width="1312" height="728">
+  <frame id="421:8600" name="Frame 3" x="0" y="0" width="1312" height="352">
+    <instance id="421:8479" name="Card" x="0" y="0" width="312" height="352" />
+    <instance id="421:8534" name="Card" x="333.3333435058594" y="0" width="312" height="352" />
+    <instance id="421:8578" name="Card" x="666.6666870117188" y="0" width="312" height="352" />
+    <instance id="421:8556" name="Card" x="1000" y="0" width="312" height="352" />
+  </frame>
+  <frame id="421:8601" name="Frame 4" x="0" y="376" width="1312" height="352">
+    <instance id="421:8602" name="Card" x="0" y="0" width="312" height="352" />
+    <instance id="421:8603" name="Card" x="333.3333435058594" y="0" width="312" height="352" />
+    <instance id="421:8604" name="Card" x="666.6666870117188" y="0" width="312" height="352" />
+    <instance id="421:8605" name="Card" x="1000" y="0" width="312" height="352" />
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

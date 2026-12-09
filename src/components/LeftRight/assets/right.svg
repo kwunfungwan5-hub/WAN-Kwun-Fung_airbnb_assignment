@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Right">
+<circle id="Background" cx="16" cy="16" r="16" fill="white"/>
+<g id="Chevron right">
+<path id="Vector" d="M18 22L12.35 16.35C12.2584 16.2565 12.2071 16.1309 12.2071 16C12.2071 15.8691 12.2584 15.7435 12.35 15.65L18 10" stroke-width="1.5" stroke="url(#paint0_linear_2502_3724)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_2502_3724" x1="12.2071" y1="16" x2="18" y2="16" gradientUnits="userSpaceOnUse">
+<stop stop-color="#263C42"/>
+<stop offset="1" stop-color="#1C3035"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,218 @@
+.ds-card {
+  display: flex;
+  flex-direction: column;
+  width: calc(var(--spacing) * 78);
+  background: var(--color-bg);
+  border-radius: calc(var(--spacing) * 4);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  gap: calc(var(--spacing) * 2);
+  position: relative;
+}
+
+.ds-card__image-section {
+  position: relative;
+  width: 100%;
+  height: calc(var(--spacing) * 60);
+  border-radius: calc(var(--spacing) * 2);
+  overflow: hidden;
+}
+
+.ds-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ds-card__heart {
+  position: absolute;
+  top: calc(var(--spacing) * 2);
+  right: calc(var(--spacing) * 2);
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1;
+}
+
+.ds-card__heart:hover {
+  animation: ds-card-heart-shine 500ms ease-out;
+}
+
+.ds-card__heart:hover path,
+.ds-card__heart--active path {
+  fill: var(--color-error-02) !important;
+  fill-opacity: 1 !important;
+  stroke: var(--color-error-02) !important;
+}
+
+.ds-card__heart--active path {
+  fill: var(--color-error-02) !important;
+  fill-opacity: 1 !important;
+  stroke: var(--color-error-02) !important;
+}
+
+.ds-card__heart--shine {
+  animation: ds-card-heart-shine 500ms ease-out;
+}
+
+.ds-card__heart--flash {
+  animation: ds-card-heart-flash 150ms ease-out;
+}
+
+@keyframes ds-card-heart-shine {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes ds-card-heart-flash {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.8);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.ds-card__dots {
+  position: absolute;
+  bottom: calc(var(--spacing) * 2);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.ds-card__rating {
+  position: absolute;
+  left: calc(var(--spacing) * 2);
+  top: calc(50% - calc(var(--spacing) * 18));
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  background: var(--color-shade-01);
+  padding: 0 calc(var(--spacing) * 2);
+  border-radius: calc(var(--spacing) * 2);
+  height: calc(var(--spacing) * 6);
+  z-index: 2;
+}
+
+.ds-card__rating span {
+  font-size: calc(var(--spacing) * 4);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-shade-02);
+}
+
+.ds-card__badge {
+  position: absolute;
+  top: calc(var(--spacing) * 4);
+  left: calc(var(--spacing) * 4);
+  background: var(--color-shade-01);
+  padding: calc(var(--spacing) * 1) calc(var(--spacing) * 2);
+  border-radius: calc(var(--spacing) * 2);
+  font-size: calc(var(--spacing) * 3.5);
+  font-weight: 590;
+  color: var(--color-shade-02);
+  z-index: 1;
+}
+
+.ds-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  padding: 0 calc(var(--spacing) * 2);
+}
+
+.ds-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-card__title {
+  font-size: calc(var(--spacing) * 5);
+  font-weight: 700;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-shade-02);
+  margin: 0;
+}
+
+.ds-card__subtitle {
+  font-size: calc(var(--spacing) * 4);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-neutral-08);
+  margin: 0;
+}
+
+.ds-card__details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(var(--spacing) * 70);
+}
+
+.ds-card__dates {
+  font-size: calc(var(--spacing) * 4);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-neutral-08);
+  margin: 0;
+}
+
+.ds-card__price {
+  font-size: calc(var(--spacing) * 5);
+  font-weight: 700;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-shade-02);
+  margin: 0;
+}
+
+/* Discount Card variant */
+.ds-card--discount {
+  background: var(--color-shade-01);
+  box-shadow: none;
+}
+
+.ds-card__price-section {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-card__original-price {
+  font-size: calc(var(--spacing) * 4);
+  font-weight: 700;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-neutral-08);
+  text-decoration: line-through;
+  position: relative;
+}
+
+.ds-card__original-price::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--color-neutral-08);
+}
+
+.ds-card__discount-price {
+  font-size: calc(var(--spacing) * 6);
+  font-weight: 700;
+  line-height: calc(var(--spacing) * 8);
+  color: var(--color-shade-02);
+}
