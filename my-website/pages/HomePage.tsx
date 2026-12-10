@@ -324,9 +324,9 @@ export default function HomePage() {
           </div>
           <div
             className="ds-home__status-viewport"
-            onTouchStart={(e) => { swipeRef.current = { x: e.touches[0].clientX, dragged: false }; }}
-            onTouchMove={(e) => { const dx = e.touches[0].clientX - swipeRef.current.x; if (Math.abs(dx) > 40) swipeRef.current.dragged = true; }}
-            onTouchEnd={(e) => { const dx = e.changedTouches[0].clientX - swipeRef.current.x; if (dx > 40) goStatus(statusPage - 1); else if (dx < -40) goStatus(statusPage + 1); setTimeout(() => { swipeRef.current.dragged = false; }, 50); }}
+            onTouchStart={(e) => { swipeRef.current = { x: e.touches[0]?.clientX ?? 0, dragged: false }; }}
+            onTouchMove={(e) => { const dx = (e.touches[0]?.clientX ?? 0) - swipeRef.current.x; if (Math.abs(dx) > 40) swipeRef.current.dragged = true; }}
+            onTouchEnd={(e) => { const dx = (e.changedTouches[0]?.clientX ?? 0) - swipeRef.current.x; if (dx > 40) goStatus(statusPage - 1); else if (dx < -40) goStatus(statusPage + 1); setTimeout(() => { swipeRef.current.dragged = false; }, 50); }}
           >
             <div className="ds-home__status-track" style={{ transform: `translateX(${statusPage * -1344}px)` }}>
               {STATUS_RECORDS.map((r) => (
