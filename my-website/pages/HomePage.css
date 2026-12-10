@@ -233,8 +233,7 @@
 .ds-home__service-tile {
   width: 96px;
   height: 96px;
-  display: grid;
-  place-items: center;
+  position: relative;
   background: transparent;
   border-radius: 16px;
   overflow: hidden;
@@ -242,13 +241,42 @@
 
 .ds-home__service-tile img,
 .ds-home__service-tile svg {
-  width: 96px;
-  height: 96px;
+  width: 160px;
+  height: 160px;
+  max-width: none;
+  margin-left: -32px;
+  margin-top: -8px;
 }
 
-.ds-home__service--selected .ds-home__service-tile {
-  box-shadow: 0 0 0 2px rgb(48 76 83 / 40%);
+.ds-home__service-label {
+  font-size: 25px;
+  line-height: 32px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-on-primary);
+  text-shadow: 0 1px 3px rgb(52 73 78 / 30%);
+}
+
+.ds-home__service--selected .ds-home__service-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   border-radius: 16px;
+  background: var(--color-shade-02);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.ds-home__service--selected .ds-home__service-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: var(--border-width-thin);
+  background: linear-gradient(to right, var(--color-primary-02), var(--color-shade-02));
+  -webkit-mask: linear-gradient(var(--color-shade-01) 0 0) content-box, linear-gradient(var(--color-shade-01) 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
 }
 
 /* Search */

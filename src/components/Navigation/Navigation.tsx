@@ -27,14 +27,8 @@ export const Navigation = forwardRef<HTMLElement, NavigationProps>(function Navi
         <div className="ds-navigation__search">
           <button className="ds-navigation__search-btn" onClick={onSearchClick} type="button">
             <span className="ds-navigation__search-text">Anywhere</span>
-            <svg className="ds-navigation__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none">
-              <path d="M2 4l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
             <span className="ds-navigation__search-divider" />
             <span className="ds-navigation__search-text">Any week</span>
-            <svg className="ds-navigation__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none">
-              <path d="M2 4l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
             <span className="ds-navigation__search-divider" />
             <span className="ds-navigation__search-text ds-navigation__search-text--muted">Add guests</span>
           </button>

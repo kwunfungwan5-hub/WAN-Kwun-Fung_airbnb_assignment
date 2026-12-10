@@ -274,7 +274,10 @@ export default function HomePage() {
           <div className="ds-home__services" role="group" aria-label="Services">
             {SERVICE_TABS.map((tab) => (
               <button key={tab.label} type="button" className={`ds-home__service${selectedService === tab.label ? " ds-home__service--selected" : ""}`} aria-pressed={selectedService === tab.label} onClick={() => setSelectedService(tab.label)}>
-                <img src={tab.src} alt={tab.label} width={160} height={160} />
+                <span className="ds-home__service-tile" aria-hidden="true">
+                  <img src={tab.src} alt="" width={160} height={160} />
+                </span>
+                <span className="ds-home__service-label">{tab.label}</span>
               </button>
             ))}
           </div>
