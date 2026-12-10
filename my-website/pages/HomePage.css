@@ -77,7 +77,7 @@
   box-sizing: border-box;
   height: 564px;
   padding: 24px 0;
-  background: var(--color-surface) url("../../my-assets/images/home-hero-crop.jpg") center center/cover no-repeat;
+  background: var(--color-surface) url("../../my-assets/images/home-hero-skyline.jpg") center top/cover no-repeat;
   position: relative;
 }
 
@@ -230,25 +230,37 @@
   box-shadow: inset 0 0 0 2px var(--color-primary-active);
 }
 
-.ds-home__service-tile {
-  width: 96px;
-  height: 96px;
-  display: grid;
-  place-items: center;
-  background: transparent;
-  border-radius: 16px;
-  overflow: hidden;
+.ds-home__service {
+  position: relative;
 }
 
-.ds-home__service-tile img,
-.ds-home__service-tile svg {
+.ds-home__service--selected::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 32px;
   width: 96px;
   height: 96px;
+  border-radius: 16px;
+  background: var(--color-shade-02);
+  opacity: 0.05;
+  pointer-events: none;
 }
 
-.ds-home__service--selected .ds-home__service-tile {
-  box-shadow: 0 0 0 2px rgb(48 76 83 / 40%);
+.ds-home__service--selected::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 32px;
+  width: 96px;
+  height: 96px;
   border-radius: 16px;
+  padding: var(--border-width-thin);
+  background: linear-gradient(to right, var(--color-primary-02), var(--color-shade-02));
+  -webkit-mask: linear-gradient(var(--color-shade-01) 0 0) content-box, linear-gradient(var(--color-shade-01) 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
 }
 
 /* Search */
@@ -427,39 +439,12 @@
   display: inline-grid;
   place-items: center;
   border-radius: 50%;
-  border: 0;
-  background: var(--color-surface-bright);
   color: var(--color-text);
-  cursor: pointer;
-  transition: background-color 150ms ease-out, transform 100ms ease-out;
 }
 
-.ds-home__arrow:hover:not(:disabled) { background: #D5DFDD; }
-.ds-home__arrow:active:not(:disabled) { transform: scale(0.95); }
-.ds-home__arrow:focus-visible { outline: 2px solid #304C53; outline-offset: 2px; }
-.ds-home__arrow:disabled {
+.ds-home__arrow--muted {
   background: var(--color-neutral-03);
   color: var(--color-on-primary);
-  cursor: not-allowed;
-}
-
-.ds-home__status-viewport {
-  width: 1312px;
-  max-width: 1312px;
-  box-sizing: content-box;
-  overflow: hidden;
-  padding: 20px 32px 32px 32px;
-  margin: -20px -32px -32px -32px;
-}
-
-.ds-home__status-track {
-  display: flex;
-  gap: 32px;
-  transition: transform 400ms ease-out;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ds-home__status-track { transition: none; }
 }
 
 .ds-home__status-grid {
