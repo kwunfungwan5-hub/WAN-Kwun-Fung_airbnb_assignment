@@ -1,7 +1,7 @@
 ---
 kind: page
 site: Airbnb
-revision: 12
+revision: 13
 status: approved
 source_ref: my-docs/specs/plan.md; my-docs/specs/spec.md; my-docs/specs/constitution.md; my-website/figma/Home.png; /tmp/airbnb-zip/Airbnb-Home-Detail/index.html
 facts_complete: true
@@ -113,6 +113,29 @@ open_questions: 0
         ]},
         {"id": "detail-footer", "items": [
           {"id": "detail-footer-legal", "component": "Text", "props": {"as": "span"}, "children": ["© 2026 Airbnb, Inc."], "states": ["default"]}
+        ]}
+      ],
+      "layout": {},
+      "media": []
+    },
+    {
+      "name": "Booking",
+      "path": "/booking",
+      "evidence": "Deliverable 3 third screen; my-docs/specs/constitution.md (Booking Confirmation)",
+      "responsive": "Desktop 1440px; 64px side margins; 1312px content",
+      "sections": [
+        {"id": "booking-nav", "items": [
+          {"id": "booking-logo", "image": "home-airbnb-logo", "alt": "Airbnb logo"}
+        ]},
+        {"id": "booking-confirm", "items": [
+          {"id": "booking-heading", "component": "Text", "props": {"as": "h1"}, "children": ["Your reservation is confirmed"], "states": ["default"]},
+          {"id": "booking-summary", "component": "Text", "props": {"as": "span"}, "children": ["Listing title, dates, guests, price breakdown passed from Detail"], "states": ["default"]}
+        ]},
+        {"id": "booking-actions", "items": [
+          {"id": "booking-back", "component": "Text", "props": {"as": "span"}, "children": ["Back to home / View listing buttons"], "states": ["default"]}
+        ]},
+        {"id": "booking-footer", "items": [
+          {"id": "booking-footer-legal", "component": "Text", "props": {"as": "span"}, "children": ["© 2026 Airbnb, Inc."], "states": ["default"]}
         ]}
       ],
       "layout": {},

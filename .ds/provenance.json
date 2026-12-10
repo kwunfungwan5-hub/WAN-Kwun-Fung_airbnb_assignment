@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "486d9788b2386d6a",
-  "generatedAt": "2026-12-09T12:46:45.549Z",
+  "sourceHash": "09bf88dc5a4d707c",
+  "generatedAt": "2026-12-09T19:37:45.764Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -158,6 +158,42 @@
       "layer": "layout",
       "confidence": 0.5,
       "reason": "텍스트 스타일 \"Heading/Section\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-label-navigation",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Label/Navigation\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-compact-emphasis",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body/Compact Emphasis\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-heading-page-title",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Heading/Page Title\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-supporting-metadata",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Supporting/Metadata\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body/Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-link",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body/Link\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
     }
   ],
   "tokens": {
@@ -261,6 +297,26 @@
       "confidence": 1,
       "reason": "학생 Figma의 정확한 원시 색"
     },
+    "COLOR:grays-white": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:fills-vibrant-use-plus-lighter-darker-quaternary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:fills-vibrant-use-plus-lighter-darker-tertiary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:var-sds-color-icon-default-default": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
     "RADIUS:md": {
       "source": "declared",
       "confidence": 1,
@@ -277,6 +333,51 @@
       "reason": "기존/가져온 비색상 layout 값"
     },
     "BORDER_WIDTH:thin": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SHADOW:elevation-03": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-400": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:var-sds-size-radius-200": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-100": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-800": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-200": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-1200": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:corner-medium": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-600": {
       "source": "declared",
       "confidence": 1,
       "reason": "기존/가져온 비색상 layout 값"
@@ -475,6 +576,126 @@
       "source": "declared",
       "confidence": 1,
       "reason": "Figma 텍스트 스타일 \"Heading/Section\""
+    },
+    "FONT_SIZE:type-label-navigation": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Label/Navigation\""
+    },
+    "FONT_WEIGHT:type-label-navigation": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Label/Navigation\""
+    },
+    "FONT_FAMILY:type-label-navigation": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Label/Navigation\""
+    },
+    "LETTER_SPACING:type-label-navigation": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Label/Navigation\""
+    },
+    "FONT_SIZE:type-body-compact-emphasis": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Compact Emphasis\""
+    },
+    "FONT_WEIGHT:type-body-compact-emphasis": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Compact Emphasis\""
+    },
+    "FONT_FAMILY:type-body-compact-emphasis": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Compact Emphasis\""
+    },
+    "LETTER_SPACING:type-body-compact-emphasis": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Compact Emphasis\""
+    },
+    "FONT_SIZE:type-heading-page-title": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Heading/Page Title\""
+    },
+    "FONT_WEIGHT:type-heading-page-title": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Heading/Page Title\""
+    },
+    "FONT_FAMILY:type-heading-page-title": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Heading/Page Title\""
+    },
+    "LETTER_SPACING:type-heading-page-title": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Heading/Page Title\""
+    },
+    "FONT_SIZE:type-supporting-metadata": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Supporting/Metadata\""
+    },
+    "FONT_WEIGHT:type-supporting-metadata": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Supporting/Metadata\""
+    },
+    "FONT_FAMILY:type-supporting-metadata": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Supporting/Metadata\""
+    },
+    "LETTER_SPACING:type-supporting-metadata": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Supporting/Metadata\""
+    },
+    "FONT_SIZE:type-body-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Regular\""
+    },
+    "FONT_WEIGHT:type-body-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Regular\""
+    },
+    "FONT_FAMILY:type-body-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Regular\""
+    },
+    "LETTER_SPACING:type-body-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Regular\""
+    },
+    "FONT_SIZE:type-body-link": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Link\""
+    },
+    "FONT_WEIGHT:type-body-link": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Link\""
+    },
+    "FONT_FAMILY:type-body-link": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Link\""
+    },
+    "LETTER_SPACING:type-body-link": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body/Link\""
     },
     "COLOR:bg": {
       "source": "human",

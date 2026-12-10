@@ -56,6 +56,15 @@ const preview: Preview = {
   parameters: {
     docs: { theme: dsTheme },
     controls: { matchers: { color: /(background|color)$/i } },
+    viewport: {
+      viewports: {
+        desktop1440: {
+          name: "Desktop 1440",
+          styles: { width: "1440px", height: "900px" },
+          type: "desktop",
+        },
+      },
+    },
     options: {
       // Figma 계층과 같은 순서로 보이게 한다.
       storySort: {

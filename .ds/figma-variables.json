@@ -2,13 +2,14 @@
   "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
   "schema_version": "1.0",
   "file_key": "rz5aQl9JETEj791u5h0fEM",
-  "imported_at": "2026-12-08T15:17:18.499Z",
+  "imported_at": "2026-12-09T19:37:45.390Z",
   "nodes": [
     "245:3518",
     "238:2188",
     "238:2256",
     "418:3128",
-    "418:3150"
+    "418:3150",
+    "812:393"
   ],
   "collections": [
     {
@@ -159,6 +160,109 @@
           "type": "COLOR",
           "value": "#D3D3D3",
           "figmaName": "Neutral 04"
+        },
+        {
+          "id": "figma-grays/white",
+          "name": "grays/white",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "Grays/White"
+        },
+        {
+          "id": "figma-fills---vibrant-(use-plus-lighter-|-darker)/quaternary",
+          "name": "fills---vibrant-(use-plus-lighter-|-darker)/quaternary",
+          "type": "COLOR",
+          "value": "#F7F7F7",
+          "figmaName": "Fills - Vibrant (Use Plus Lighter | Darker)/Quaternary"
+        },
+        {
+          "id": "figma-fills---vibrant-(use-plus-lighter-|-darker)/tertiary",
+          "name": "fills---vibrant-(use-plus-lighter-|-darker)/tertiary",
+          "type": "COLOR",
+          "value": "#F2F2F2",
+          "figmaName": "Fills - Vibrant (Use Plus Lighter | Darker)/Tertiary"
+        },
+        {
+          "id": "figma-var(--sds-color-icon-default-default)",
+          "name": "var(--sds-color-icon-default-default)",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "var(--sds-color-icon-default-default)"
+        }
+      ]
+    },
+    {
+      "name": "Figma Layout",
+      "modes": [
+        {
+          "id": "f2",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": [
+        {
+          "id": "figma-elevation-03",
+          "name": "elevation-03",
+          "type": "STRING",
+          "category": "SHADOW",
+          "value": "0px 6px 16px 0px #0000001F",
+          "figmaName": "Elevation 03"
+        },
+        {
+          "id": "figma-var(--sds-size-space-400)",
+          "name": "var(--sds-size-space-400)",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "var(--sds-size-space-400)"
+        },
+        {
+          "id": "figma-var(--sds-size-radius-200)",
+          "name": "var(--sds-size-radius-200)",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "var(--sds-size-radius-200)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-100)",
+          "name": "var(--sds-size-space-100)",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "var(--sds-size-space-100)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-800)",
+          "name": "var(--sds-size-space-800)",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "var(--sds-size-space-800)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-200)",
+          "name": "var(--sds-size-space-200)",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "var(--sds-size-space-200)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-1200)",
+          "name": "var(--sds-size-space-1200)",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "var(--sds-size-space-1200)"
+        },
+        {
+          "id": "figma-corner/medium",
+          "name": "corner/medium",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "Corner/Medium"
+        },
+        {
+          "id": "figma-var(--sds-size-space-600)",
+          "name": "var(--sds-size-space-600)",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "var(--sds-size-space-600)"
         }
       ]
     }
@@ -275,6 +379,132 @@
         "questions": [
           "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
         ]
+      },
+      {
+        "name": "Label/Navigation",
+        "raw": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+        "fields": {
+          "family": "Open Sans",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "24",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "24",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body/Compact Emphasis",
+        "raw": "Font(family: \"Open Sans\", style: Bold, size: 16, weight: 700, lineHeight: 24, letterSpacing: 0)",
+        "fields": {
+          "family": "Open Sans",
+          "style": "Bold",
+          "size": "16",
+          "weight": "700",
+          "lineHeight": "24",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "24",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Heading/Page Title",
+        "raw": "Font(family: \"Open Sans\", style: Bold, size: 31, weight: 700, lineHeight: 40, letterSpacing: 0)",
+        "fields": {
+          "family": "Open Sans",
+          "style": "Bold",
+          "size": "31",
+          "weight": "700",
+          "lineHeight": "40",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "40",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Supporting/Metadata",
+        "raw": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+        "fields": {
+          "family": "Open Sans",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "24",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "24",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body/Regular",
+        "raw": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+        "fields": {
+          "family": "Open Sans",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "24",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "24",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body/Link",
+        "raw": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+        "fields": {
+          "family": "Open Sans",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "24",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "24",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
       }
     ],
     "questions": [
@@ -282,7 +512,13 @@
     ]
   },
   "effects": {
-    "converted": [],
+    "converted": [
+      {
+        "name": "elevation-03",
+        "raw": "Effect(type: DROP_SHADOW, color: #0000001F, offset: (0, 6), radius: 16, spread: 0)",
+        "value": "0px 6px 16px 0px #0000001F"
+      }
+    ],
     "review": []
   },
   "gradients": [],
@@ -314,6 +550,25 @@
     "Gradient 03": "",
     "Body/Emphasis": "Font(family: \"Open Sans\", style: Bold, size: 16, weight: 700, lineHeight: 24, letterSpacing: 0)",
     "Label/Button": "Font(family: \"Open Sans\", style: Bold, size: 16, weight: 700, lineHeight: 24, letterSpacing: 0)",
-    "Heading/Section": "Font(family: \"Open Sans\", style: Bold, size: 25, weight: 700, lineHeight: 32, letterSpacing: 0)"
+    "Heading/Section": "Font(family: \"Open Sans\", style: Bold, size: 25, weight: 700, lineHeight: 32, letterSpacing: 0)",
+    "Label/Navigation": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+    "Body/Compact Emphasis": "Font(family: \"Open Sans\", style: Bold, size: 16, weight: 700, lineHeight: 24, letterSpacing: 0)",
+    "Heading/Page Title": "Font(family: \"Open Sans\", style: Bold, size: 31, weight: 700, lineHeight: 40, letterSpacing: 0)",
+    "Supporting/Metadata": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+    "Body/Regular": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+    "Grays/White": "#ffffff",
+    "Fills - Vibrant (Use Plus Lighter | Darker)/Quaternary": "#f7f7f7",
+    "Fills - Vibrant (Use Plus Lighter | Darker)/Tertiary": "#f2f2f2",
+    "Body/Link": "Font(family: \"Open Sans\", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0)",
+    "Elevation 03": "Effect(type: DROP_SHADOW, color: #0000001F, offset: (0, 6), radius: 16, spread: 0)",
+    "var(--sds-size-space-400)": "16",
+    "var(--sds-size-radius-200)": "8",
+    "var(--sds-size-space-100)": "4",
+    "var(--sds-size-space-800)": "32",
+    "var(--sds-size-space-200)": "8",
+    "var(--sds-size-space-1200)": "48",
+    "var(--sds-color-icon-default-default)": "#ffffff",
+    "Corner/Medium": "12",
+    "var(--sds-size-space-600)": "24"
   }
 }
