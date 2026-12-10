@@ -4,7 +4,8 @@
   "locale": "en",
   "pages": [
     { "name": "Home", "path": "/", "entry": "my-website/pages/HomePage.tsx" },
-    { "name": "Detail", "path": "/detail", "entry": "my-website/pages/DetailPage.tsx" }
+    { "name": "Detail", "path": "/detail", "entry": "my-website/pages/DetailPage.tsx" },
+    { "name": "Booking", "path": "/booking", "entry": "my-website/pages/BookingPage.tsx" }
   ],
-  "routes": ["/", "/detail"]
+  "routes": ["/", "/detail", "/booking"]
 }
